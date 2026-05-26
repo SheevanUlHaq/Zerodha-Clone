@@ -11,3 +11,31 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.pricing-box{
+  display: flex;
+  flex-direction: row;
+}
+
+a{
+  text-decoration: none;
+}
+.partner-img{
+    max-width: 180px;
+    height: 60px;
+    object-fit: contain;
+}
+
+#supportWrapper a {
+  text-decoration: underline;
+}
+
+#supportWrapper input {
+  height: 60px;
+  border-radius: 5px;
+  border: none;
+}
+
+#supportWrapper {
+  min-height: 420px;
+}
